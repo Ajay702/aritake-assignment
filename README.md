@@ -111,4 +111,4 @@ Environment variables are documented in `.env.example`; no credentials are commi
 - Redis visibility timeout: 300 seconds
 
 Production should use PostgreSQL, a highly available Redis deployment, authenticated profiler access, and real secret management. See `DESIGN.md` for queue trade-offs and `ANSWERS.md` for the requested incident and architecture reasoning.
-# ajay-aritake
+
