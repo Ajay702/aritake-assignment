@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local virtual environments (this checkout started life as one)
+bin/
+lib/
+include/
+pyvenv.cfg
+CACHEDIR.TAG
+.venv/
+venv/
+
+# Django/runtime
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+celerybeat-schedule*
+
+# Secrets and local overrides
+.env
+.env.*
+!.env.example
+
+# Editors/OS
+.DS_Store
+.idea/
+.vscode/
+
+# PDF review intermediates
+tmp/

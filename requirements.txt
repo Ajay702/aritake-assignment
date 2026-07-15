@@ -1,0 +1,9 @@
+Django>=5.2.8,<5.3
+celery[redis]>=5.5,<5.7
+django-silk>=5.4,<6
+redis>=5.2,<7
+
+# Test and quality tooling
+pytest>=8.3,<10
+pytest-django>=4.11,<5
+ruff>=0.12,<1
